@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Industria Ladrillera Delta S.A.C. | Venta de Ladrillos Directo de Planta en Rioja, San Martín</title>
+  <meta
+    name="description"
+    content="Industria Ladrillera Delta S.A.C. en Rioja, San Martín, Perú. Venta directa por millar de King Kong 18 huecos, Pandereta, Ladrillo de Techo 15 y 12, Caravista y Pastelero para el Alto Mayo y toda la región San Martín."
+  />
+
+  <!-- Google Fonts: Montserrat (Títulos) & Inter (Textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+
+  <!-- Estilos principales -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       1. NAVBAR FIJO
+  ========================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="navbar__brand" aria-label="Inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <i data-lucide="blocks"></i>
+        </span>
+        <span class="brand-text">
+          <strong data-config="brandShortName">LADRILLERA DELTA</strong>
+          <small data-config="brandSubtitle">S.A.C.</small>
+        </span>
+      </a>
+
+      <nav class="navbar__nav" id="navMenu" aria-label="Navegación principal">
+        <ul class="navbar__links">
+          <li><a href="#productos" class="nav-link">Productos</a></li>
+          <li><a href="#calculadora" class="nav-link">Calculadora</a></li>
+          <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+          <li><a href="#ubicacion" class="nav-link">Ubicación</a></li>
+        </ul>
+
+        <a
+          href="#"
+          class="btn btn--whatsapp btn--sm navbar__cta"
+          data-wa-general="Hola Ladrillera Delta, quiero consultar precio por millar y stock del día directo de planta."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i data-lucide="message-circle"></i>
+          <span>Cotizar por WhatsApp</span>
+        </a>
+      </nav>
+
+      <button
+        class="navbar__toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <i data-lucide="menu" class="icon-menu"></i>
+        <i data-lucide="x" class="icon-close"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         2. HERO SECTION
+    ========================================================== -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__carousel" id="heroCarousel">
+          <div class="hero__slide is-active">
+            <img
+              src="assets/img/hero-1.png"
+              alt="Ladrillos de arcilla roja apilados en patio industrial listos para despacho"
+              class="hero__img"
+            />
+          </div>
+          <div class="hero__slide">
+            <img
+              src="assets/img/hero-2.png"
+              alt="Construcción de muros estructurales con ladrillo King Kong en obra"
+              class="hero__img"
+            />
+          </div>
+          <div class="hero__slide">
+            <img
+              src="assets/img/hero-3.png"
+              alt="Carga de millares de ladrillo en camión de transporte en planta"
+              class="hero__img"
+            />
+          </div>
+          <div class="hero__slide">
+            <img
+              src="assets/img/hero-4.png"
+              alt="Vista panorámica de planta ladrillera y hornos de cocción en San Martín"
+              class="hero__img"
+            />
+          </div>
+        </div>
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <a
+          href="tel:+51999999999"
+          class="hero__phone-cta"
+          data-tel-link
+          aria-label="Llamar directo a planta"
+        >
+          <span class="hero__phone-icon" aria-hidden="true">
+            <i data-lucide="phone-call"></i>
+          </span>
+          <span class="hero__phone-text">
+            Llamar directo a planta:
+            <strong data-config="phoneDisplay">+51 999 999 999</strong>
+          </span>
+        </a>
+
+        <h1 class="hero__title">
+          Ladrillos de Arcilla de <span>Alta Resistencia</span>, Directo de Planta por Millar
+        </h1>
+
+        <p class="hero__subtitle">
+          Abastecemos a <strong>obras, constructoras, ferreterías y maestros de obra en Rioja,
+          el Alto Mayo y toda la región San Martín</strong> con unidades estructurales de cocción
+          uniforme, carga ágil en patio y precios directos de fábrica.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#productos" class="btn btn--primary btn--lg">
+            <i data-lucide="layout-grid"></i>
+            <span>Ver Catálogo de Ladrillos</span>
+          </a>
+
+          <a
+            href="#"
+            class="btn btn--whatsapp btn--lg"
+            data-wa-general="Hola Ladrillera Delta, quiero consultar la disponibilidad de lotes del día y precios por millar en planta."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i data-lucide="message-circle"></i>
+            <span>Consultar Disponibilidad Ahora</span>
+          </a>
+        </div>
+
+        <!-- Barra de confianza -->
+        <div class="trust-bar" role="region" aria-label="Ventajas principales">
+          <div class="trust-bar__item">
+            <i data-lucide="map-pin"></i>
+            <span>Planta en Rioja, San Martín</span>
+          </div>
+          <span class="trust-bar__divider" aria-hidden="true">•</span>
+          <div class="trust-bar__item">
+            <i data-lucide="layers"></i>
+            <span>Venta por millar</span>
+          </div>
+          <span class="trust-bar__divider" aria-hidden="true">•</span>
+          <div class="trust-bar__item">
+            <i data-lucide="truck"></i>
+            <span>Carga directa en planta</span>
+          </div>
+          <span class="trust-bar__divider" aria-hidden="true">•</span>
+          <div class="trust-bar__item">
+            <i data-lucide="hard-hat"></i>
+            <span>Atención a obras y ferreterías</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Indicadores discretos del carrusel -->
+      <div class="hero__indicators" id="heroIndicators" role="tablist" aria-label="Escenas de planta">
+        <button
+          type="button"
+          class="hero__indicator is-active"
+          data-slide="0"
+          role="tab"
+          aria-selected="true"
+          aria-label="Escena 1: Patio de despacho"
+        ></button>
+        <button
+          type="button"
+          class="hero__indicator"
+          data-slide="1"
+          role="tab"
+          aria-selected="false"
+          aria-label="Escena 2: Construcción con King Kong"
+        ></button>
+        <button
+          type="button"
+          class="hero__indicator"
+          data-slide="2"
+          role="tab"
+          aria-selected="false"
+          aria-label="Escena 3: Carga de millares en camión"
+        ></button>
+        <button
+          type="button"
+          class="hero__indicator"
+          data-slide="3"
+          role="tab"
+          aria-selected="false"
+          aria-label="Escena 4: Planta y hornos en San Martín"
+        ></button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. CATÁLOGO DE PRODUCTOS
+    ========================================================== -->
+    <section class="section section--light" id="productos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Catálogo Técnico</span>
+          <h2 class="section-title">Nuestros Ladrillos de Arcilla Cocida</h2>
+          <p class="section-desc">
+            Fabricados bajo estándares constructivos del mercado peruano. Como nuestra
+            disponibilidad en patio varía diariamente según los lotes de horneado, consulta el
+            stock del día directamente por WhatsApp.
+          </p>
+        </div>
+
+        <!-- Filtros rápidos -->
+        <div class="filter-bar" role="tablist" aria-label="Filtrar ladrillos por categoría">
+          <button
+            type="button"
+            class="filter-btn is-active"
+            data-filter="todos"
+            role="tab"
+            aria-selected="true"
+          >
+            Todos
+          </button>
+          <button
+            type="button"
+            class="filter-btn"
+            data-filter="muros-portantes"
+            role="tab"
+            aria-selected="false"
+          >
+            Muros Portantes
+          </button>
+          <button
+            type="button"
+            class="filter-btn"
+            data-filter="tabiqueria"
+            role="tab"
+            aria-selected="false"
+          >
+            Tabiquería
+          </button>
+          <button
+            type="button"
+            class="filter-btn"
+            data-filter="techos"
+            role="tab"
+            aria-selected="false"
+          >
+            Techos
+          </button>
+          <button
+            type="button"
+            class="filter-btn"
+            data-filter="acabados"
+            role="tab"
+            aria-selected="false"
+          >
+            Acabados
+          </button>
+        </div>
+
+        <!-- Grid dinámico de productos (renderizado desde js/app.js) -->
+        <div class="catalog-grid" id="catalogGrid" aria-live="polite"></div>
+
+        <div class="catalog-note">
+          <i data-lucide="info"></i>
+          <p>
+            <strong>Nota comercial:</strong> La disponibilidad en patio varía diariamente por
+            lotes de producción. Escríbenos para confirmar stock del día, precios por millar y
+            coordinación de carga en planta.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. CALCULADORA RÁPIDA DE LADRILLOS
+    ========================================================== -->
+    <section class="section section--slate" id="calculadora">
+      <div class="container">
+        <div class="calculator-layout">
+          <div class="calculator-intro">
+            <span class="section-eyebrow section-eyebrow--light">Herramienta de Obra</span>
+            <h2 class="section-title section-title--light">
+              Calculadora Rápida de Ladrillos
+            </h2>
+            <p class="section-desc section-desc--light">
+              Estima en segundos cuántos ladrillos y millares necesitas para tu muro o losa
+              aligerada. El cálculo incluye automáticamente un <strong>5% adicional de
+              desperdicio</strong> por cortes y roturas en obra.
+            </p>
+
+            <ul class="calculator-highlights">
+              <li>
+                <i data-lucide="check-circle-2"></i>
+                <span>Rendimiento real por m² según tipo de ladrillo peruano.</span>
+              </li>
+              <li>
+                <i data-lucide="check-circle-2"></i>
+                <span>Incluye +5% de margen técnico por rotura en obra.</span>
+              </li>
+              <li>
+                <i data-lucide="check-circle-2"></i>
+                <span>Envía el resumen listo a nuestro equipo comercial por WhatsApp.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="calculator-card">
+            <form id="brickCalculatorForm" class="calc-form" novalidate>
+              <div class="form-group">
+                <label for="calcBrickType" class="form-label">
+                  1. Selecciona el tipo de ladrillo
+                </label>
+                <div class="select-wrapper">
+                  <select id="calcBrickType" name="brickType" class="form-control">
+                    <!-- Opciones inyectadas desde js/app.js -->
+                  </select>
+                  <i data-lucide="chevron-down" class="select-icon"></i>
+                </div>
+                <small class="form-hint" id="calcBrickHint">
+                  Rendimiento referencial: 39 und/m²
+                </small>
+              </div>
+
+              <div class="form-group">
+                <label for="calcArea" class="form-label">
+                  2. Ingresa el área a construir (m²)
+                </label>
+                <div class="input-unit-group">
+                  <input
+                    type="number"
+                    id="calcArea"
+                    name="area"
+                    class="form-control"
+                    min="1"
+                    max="100000"
+                    step="0.5"
+                    value="50"
+                    placeholder="Ej. 50"
+                    required
+                  />
+                  <span class="input-unit">m²</span>
+                </div>
+
+                <div class="quick-presets" aria-label="Áreas rápidas sugeridas">
+                  <span>Áreas frecuentes:</span>
+                  <button type="button" class="preset-chip" data-area="25">25 m²</button>
+                  <button type="button" class="preset-chip is-selected" data-area="50">50 m²</button>
+                  <button type="button" class="preset-chip" data-area="100">100 m²</button>
+                  <button type="button" class="preset-chip" data-area="250">250 m²</button>
+                </div>
+              </div>
+
+              <!-- Resultados en vivo -->
+              <div class="calc-results" aria-live="polite">
+                <div class="calc-results__header">
+                  <span>Resultado estimado (incluye +5% desperdicio)</span>
+                  <span class="badge badge--terracotta" id="calcUsageTag">Muro portante</span>
+                </div>
+
+                <div class="calc-metrics">
+                  <div class="metric-box">
+                    <span class="metric-box__label">Total estimado</span>
+                    <strong class="metric-box__value" id="resTotalUnits">2,048</strong>
+                    <span class="metric-box__sub">ladrillos</span>
+                  </div>
+                  <div class="metric-box metric-box--highlight">
+                    <span class="metric-box__label">Equivalente aprox.</span>
+                    <strong class="metric-box__value" id="resMillares">2.05</strong>
+                    <span class="metric-box__sub">millares</span>
+                  </div>
+                </div>
+
+                <div class="calc-breakdown">
+                  <span>Base neta: <strong id="resBaseUnits">1,950</strong> und</span>
+                  <span>•</span>
+                  <span>+5% desperdicio: <strong id="resWasteUnits">98</strong> und</span>
+                </div>
+              </div>
+
+              <a
+                href="#"
+                id="calcWhatsappBtn"
+                class="btn btn--whatsapp btn--lg btn--block"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i data-lucide="send"></i>
+                <span>Enviar este cálculo por WhatsApp</span>
+              </a>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. ¿POR QUÉ ELEGIR NUESTRA PLANTA?
+    ========================================================== -->
+    <section class="section" id="nosotros">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Industria Ladrillera Delta S.A.C.</span>
+          <h2 class="section-title">¿Por qué elegir nuestra planta?</h2>
+          <p class="section-desc">
+            En <strong>Industria Ladrillera Delta S.A.C.</strong> aseguramos continuidad de obra,
+            resistencia estructural y trato directo de fábrica para proyectos en Rioja, el Alto
+            Mayo y toda la región San Martín.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-card__icon">
+              <i data-lucide="flame"></i>
+            </div>
+            <h3 class="pillar-card__title">Arcilla seleccionada y cocción uniforme</h3>
+            <p class="pillar-card__text">
+              Utilizamos materia prima de cantera controlada y horneado parejo que garantiza
+              color rojizo sólido, baja absorción y alta resistencia mecánica a la compresión.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon">
+              <i data-lucide="truck"></i>
+            </div>
+            <h3 class="pillar-card__title">Despacho rápido en planta con control de carga</h3>
+            <p class="pillar-card__text">
+              Patio amplio de maniobras para camiones y volquetes. Verificamos el conteo por
+              millar y cuidamos el estibado para reducir mermas durante el traslado a obra.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon">
+              <i data-lucide="badge-percent"></i>
+            </div>
+            <h3 class="pillar-card__title">Precios directos de fábrica por volumen</h3>
+            <p class="pillar-card__text">
+              Tarifas competitivas sin intermediarios, con atención preferencial para obras,
+              ferreterías, constructoras y compras programadas por millares en Rioja, el Alto Mayo
+              y toda la región San Martín.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. UBICACIÓN, HORARIOS Y CONTACTO
+    ========================================================== -->
+    <section class="section section--light" id="ubicacion">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Atención en Planta</span>
+          <h2 class="section-title">Ubicación, Horarios y Contacto Directo</h2>
+          <p class="section-desc">
+            Coordina tu recojo en planta o consulta disponibilidad de lotes antes de enviar tu
+            transporte.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-card">
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div>
+                <h3>Dirección de Planta</h3>
+                <p data-config="address">
+                  Carretera / Sector [Dirección exacta], Rioja, San Martín, Perú
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <i data-lucide="clock"></i>
+              </div>
+              <div>
+                <h3>Horario de Atención y Despacho</h3>
+                <p data-config="scheduleWeekdays">Lunes a Viernes: 7:00 a.m. – 5:30 p.m.</p>
+                <p data-config="scheduleSaturday">Sábados: 7:00 a.m. – 1:30 p.m.</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <i data-lucide="phone-call"></i>
+              </div>
+              <div>
+                <h3>Central de Ventas y Despacho</h3>
+                <p>
+                  Celular / WhatsApp:
+                  <strong data-config="phoneDisplay">+51 999 999 999</strong>
+                </p>
+                <p>
+                  Teléfono fijo:
+                  <strong data-config="landlineDisplay">(01) 555-0190</strong>
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a href="tel:+51999999999" class="btn btn--dark btn--lg" data-tel-link>
+                <i data-lucide="phone"></i>
+                <span>Llamar ahora</span>
+              </a>
+
+              <a
+                href="#"
+                class="btn btn--whatsapp btn--lg"
+                data-wa-general="Hola Ladrillera Delta, deseo coordinar despacho en planta en Rioja y consultar disponibilidad del día."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i data-lucide="message-circle"></i>
+                <span>Escribir por WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <iframe
+              id="plantMapIframe"
+              title="Ubicación de Industria Ladrillera Delta S.A.C. en Rioja, San Martín, Perú"
+              src="https://www.google.com/maps?q=Rioja,+San+Martin,+Peru&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <div class="map-card__footer">
+              <span>
+                <i data-lucide="navigation"></i>
+                Planta en Rioja, San Martín • Acceso para camiones y carga pesada
+              </span>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Rioja,+San+Martin,+Peru"
+                id="plantMapExternalLink"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Abrir en Google Maps
+                <i data-lucide="external-link"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       7. FOOTER
+  ========================================================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="navbar__brand navbar__brand--footer">
+          <span class="brand-mark" aria-hidden="true">
+            <i data-lucide="blocks"></i>
+          </span>
+          <span class="brand-text">
+            <strong data-config="brandShortName">LADRILLERA DELTA</strong>
+            <small data-config="brandSubtitle">S.A.C.</small>
+          </span>
+        </div>
+        <p class="footer__desc">
+          <strong>Industria Ladrillera Delta S.A.C.</strong> — Fabricación y venta directa por
+          millar de ladrillos de arcilla cocida para obras, constructoras y ferreterías en Rioja,
+          el Alto Mayo y toda la región San Martín.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos">Catálogo de Productos</a></li>
+          <li><a href="#calculadora">Calculadora de Ladrillos</a></li>
+          <li><a href="#nosotros">Nuestra Planta</a></li>
+          <li><a href="#ubicacion">Ubicación y Horarios</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contacto Directo</h4>
+        <ul>
+          <li>
+            <a href="tel:+51999999999" data-tel-link>
+              <i data-lucide="phone"></i>
+              <span data-config="phoneDisplay">+51 999 999 999</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="#"
+              data-wa-general="Hola Ladrillera Delta, solicito información comercial y lista de precios por millar."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i data-lucide="message-circle"></i>
+              <span>WhatsApp Comercial</span>
+            </a>
+          </li>
+          <li class="footer__note">
+            * Disponibilidad sujeta a lotes diarios de producción en planta.
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>
+          &copy; <span id="currentYear"></span>
+          <span data-config="companyName">Industria Ladrillera Delta S.A.C.</span>. Todos los
+          derechos reservados.
+        </p>
+        <p>Rioja, San Martín, Perú • Atención B2B y B2C</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       BOTÓN FLOTANTE DE WHATSAPP
+  ========================================================== -->
+  <div class="wa-float" aria-label="Contacto rápido por WhatsApp">
+    <span class="wa-float__tooltip" role="status">
+      ¿Consultas stock o precios? Escríbenos
+    </span>
+    <a
+      href="#"
+      class="wa-float__btn"
+      data-wa-general="Hola Ladrillera Delta, quiero consultar precio y stock del día para ladrillos por millar."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Escribir por WhatsApp"
+    >
+      <i data-lucide="message-circle"></i>
+    </a>
+  </div>
+
+  <!-- Lógica de aplicación -->
+  <script src="js/app.js" defer></script>
+</body>
+</html>
