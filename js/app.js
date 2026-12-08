@@ -238,9 +238,12 @@ function applyBusinessConfig() {
 
   // Mapa de planta
   const mapIframe = document.getElementById('plantMapIframe');
-  const mapLink = document.getElementById('plantMapExternalLink');
   if (mapIframe && CONFIG.mapEmbedUrl) mapIframe.src = CONFIG.mapEmbedUrl;
-  if (mapLink && CONFIG.mapExternalUrl) mapLink.href = CONFIG.mapExternalUrl;
+  if (CONFIG.mapExternalUrl) {
+    document.querySelectorAll('[data-map-external-link]').forEach((link) => {
+      link.href = CONFIG.mapExternalUrl;
+    });
+  }
 
   // Año actual en footer
   const yearEl = document.getElementById('currentYear');

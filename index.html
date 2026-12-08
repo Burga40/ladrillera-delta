@@ -546,22 +546,45 @@
           </div>
 
           <div class="map-card">
-            <iframe
-              id="plantMapIframe"
-              title="Ubicación exacta de Industria Ladrillera Delta S.A.C. (XQHJ+6F, Rioja 22825)"
-              src="https://www.google.com/maps?q=XQHJ%2B6F,+Rioja+22825,+Peru&output=embed&z=17"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen
-            ></iframe>
+            <div class="map-card__viewport">
+              <div class="map-card__label">
+                <div class="map-card__label-head">
+                  <strong class="map-card__label-title">Ladrillera Delta S.A.C.</strong>
+                  <span class="map-card__label-sub">
+                    Jr. Miguel Grau S/N, Cas. Las Delicias, Rioja
+                  </span>
+                </div>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=XQHJ%2B6F,+Rioja+22825,+Peru"
+                  class="map-card__label-btn"
+                  data-map-external-link
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i data-lucide="external-link"></i>
+                  <span>Abrir en Maps</span>
+                </a>
+              </div>
+
+              <iframe
+                id="plantMapIframe"
+                title="Ubicación exacta de Ladrillera Delta S.A.C. en Cas. Las Delicias, Rioja"
+                src="https://www.google.com/maps?q=XQHJ%2B6F,+Rioja+22825,+Peru&output=embed&z=17"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+
             <div class="map-card__footer">
               <span>
                 <i data-lucide="navigation"></i>
-                XQHJ+6F, Rioja 22825 • Acceso para camiones y carga pesada
+                Ladrillera Delta S.A.C. • Acceso para camiones y carga pesada
               </span>
               <a
                 href="https://www.google.com/maps/search/?api=1&query=XQHJ%2B6F,+Rioja+22825,+Peru"
                 id="plantMapExternalLink"
+                data-map-external-link
                 target="_blank"
                 rel="noopener noreferrer"
               >
