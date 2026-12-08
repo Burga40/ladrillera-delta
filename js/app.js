@@ -13,14 +13,14 @@ const CONFIG = {
   phoneTel: '+51999999999',
   phoneDisplay: '+51 999 999 999',
   landlineDisplay: '(042) 555-0190',
-  address: 'Carretera / Sector [Dirección exacta], Rioja, San Martín, Perú',
+  address: 'Jr. Miguel Grau Nro. S/N, Cas. Las Delicias, Rioja - Rioja, San Martín',
   scheduleWeekdays: 'Lunes a Viernes: 7:00 a.m. – 5:30 p.m.',
   scheduleSaturday: 'Sábados: 7:00 a.m. – 1:30 p.m.',
   wasteFactor: 0.05, // 5% de desperdicio técnico por cortes y roturas en obra
   mapEmbedUrl:
-    'https://www.google.com/maps?q=Rioja,+San+Martin,+Peru&output=embed',
+    'https://www.google.com/maps?q=Las+Delicias,+Rioja,+San+Martin,+Peru&output=embed',
   mapExternalUrl:
-    'https://www.google.com/maps/search/?api=1&query=Rioja,+San+Martin,+Peru',
+    'https://www.google.com/maps/search/?api=1&query=Jr.+Miguel+Grau,+Las+Delicias,+Rioja,+San+Martin,+Peru',
 };
 
 /**
