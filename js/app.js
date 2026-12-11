@@ -15,6 +15,7 @@ const CONFIG = {
   phoneTel: '+51999999999',
   phoneDisplay: '+51 999 999 999',
   landlineDisplay: '(042) 555-0190',
+  email: 'Industrialadrilleradelta@gmail.com',
   address: 'Jr. Miguel Grau Nro. S/N, Cas. Las Delicias, Rioja 22825, San Martín (XQHJ+6F)',
   scheduleWeekdays: 'Lunes a Viernes: 7:00 a.m. – 5:30 p.m.',
   scheduleSaturday: 'Sábados: 7:00 a.m. – 1:30 p.m.',
@@ -407,6 +408,10 @@ function applyBusinessConfig() {
 
   document.querySelectorAll('[data-tel-link]').forEach((link) => {
     link.setAttribute('href', `tel:${CONFIG.phoneTel}`);
+  });
+
+  document.querySelectorAll('[data-email-link]').forEach((link) => {
+    link.setAttribute('href', `mailto:${CONFIG.email}`);
   });
 
   document.querySelectorAll('[data-wa-general]').forEach((link) => {

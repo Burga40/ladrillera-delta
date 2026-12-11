@@ -1508,6 +1508,18 @@ select {
 .loc-block__v--mono {
   font-family: var(--font-mono);
   font-size: 0.9rem;
+  word-break: break-word;
+}
+
+.loc-email-link {
+  text-decoration: underline;
+  text-decoration-color: var(--terracotta);
+  text-underline-offset: 3px;
+  transition: color 0.18s ease;
+}
+
+.loc-email-link:hover {
+  color: var(--terracotta);
 }
 
 .loc-actions {
